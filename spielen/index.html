@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Evolyx Idle — Evolve one planet</title>
+<meta name="description" content="Free idle game for Android: evolve one planet from molten rock to a singularity. 100 evolutions, 20 eras.">
+<meta property="og:title" content="Evolyx Idle — Evolve one planet">
+<meta property="og:description" content="100 evolutions. 20 eras. One planet. Free on Google Play.">
+<meta property="og:image" content="img/poster.jpg">
+<meta name="theme-color" content="#0b1026">
+<link rel="icon" href="img/icon.png">
+<style>
+:root{--bg:#0b1026;--karte:#121a3a;--rand:#2a3566;--text:#dfe6f5;--blass:#9aa6c4;--gold:#ffe3a3;--gold2:#e9b960;--akzent:#46e6a3}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:radial-gradient(1200px 700px at 50% -10%,#2a1f5a 0%,var(--bg) 60%) fixed,var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:980px;margin:0 auto;padding:20px 18px 40px}
+header{display:flex;align-items:center;gap:12px}
+header img{width:44px;height:44px;border-radius:11px}
+header b{font-family:Georgia,"Times New Roman",serif;letter-spacing:.18em;color:var(--gold);font-size:1.15rem}
+header span{color:var(--blass);font-size:.8rem;display:block;letter-spacing:.04em}
+.hero{display:grid;grid-template-columns:1fr;gap:24px;align-items:center;margin-top:22px}
+@media(min-width:820px){.hero{grid-template-columns:1.1fr .9fr;gap:40px;margin-top:40px}}
+h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;color:var(--gold);font-size:clamp(2rem,6.5vw,3.3rem);line-height:1.08;margin:0 0 14px}
+.sub{color:var(--text);font-size:1.08rem;margin:0 0 22px;max-width:34em}
+.cta{display:inline-flex;align-items:center;gap:12px;background:linear-gradient(180deg,#ffe9b5,var(--gold2));color:#1b1430;font-weight:700;font-size:1.12rem;text-decoration:none;padding:16px 26px;border-radius:14px;box-shadow:0 8px 30px rgba(233,185,96,.28)}
+.cta:active{transform:translateY(1px)}
+.cta svg{width:22px;height:22px}
+.hinweis{color:var(--blass);font-size:.85rem;margin-top:10px}
+.video{justify-self:center;width:min(78vw,330px);aspect-ratio:9/16;border-radius:22px;overflow:hidden;border:1px solid var(--rand);box-shadow:0 20px 60px rgba(0,0,0,.5);background:#000}
+.video video{width:100%;height:100%;object-fit:cover;display:block}
+.punkte{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:44px 0 10px;padding:0;list-style:none}
+.punkte li{background:var(--karte);border:1px solid var(--rand);border-radius:16px;padding:18px}
+.punkte b{display:block;color:var(--gold);margin-bottom:4px}
+.punkte p{margin:0;color:var(--blass);font-size:.95rem}
+.bilder{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:18px 2px 8px;margin:0 -2px}
+.bilder img{flex:0 0 auto;width:min(46vw,216px);aspect-ratio:9/16;border-radius:16px;border:1px solid var(--rand);scroll-snap-align:start;object-fit:cover}
+.unten{text-align:center;margin:36px 0 8px}
+footer{border-top:1px solid var(--rand);margin-top:40px;padding-top:18px;color:var(--blass);font-size:.8rem;line-height:1.6}
+footer a{color:var(--akzent)}
+.sprachen{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.sprachen button{background:none;border:1px solid var(--rand);color:var(--blass);border-radius:999px;padding:3px 10px;font:inherit;cursor:pointer}
+.sprachen button[aria-pressed=true]{color:var(--gold);border-color:var(--gold2)}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <img src="img/icon.png" alt="" width="44" height="44">
+  <div><b>EVOLYX</b><span data-t="studio">by Cyblux Studios</span></div>
+</header>
+
+<section class="hero">
+  <div>
+    <h1 data-t="titel">One planet.<br>100 evolutions.</h1>
+    <p class="sub" data-t="unter">Tap, upgrade and watch your world grow — from molten rock to living oceans, a Dyson swarm and finally a singularity.</p>
+    <a class="cta" id="play" href="https://play.google.com/store/apps/details?id=com.cybluxstudios.evolyx">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z"/></svg>
+      <span data-t="knopf">Play free on Google Play</span>
+    </a>
+    <div class="hinweis" data-t="hinweis">Free to play · Android · 7 languages</div>
+  </div>
+  <div class="video">
+    <video src="spot.mp4" poster="img/poster.jpg" autoplay muted loop playsinline preload="metadata"></video>
+  </div>
+</section>
+
+<ul class="punkte">
+  <li><b data-t="p1t">20 eras</b><p data-t="p1">Every era changes the whole planet — new look, new upgrades, new goals.</p></li>
+  <li><b data-t="p2t">Idle at your pace</b><p data-t="p2">Your planet keeps evolving while you are away. Come back to a bigger world.</p></li>
+  <li><b data-t="p3t">Collect worlds</b><p data-t="p3">Every world you reach stays in your collection — show any of them as your planet.</p></li>
+  <li><b data-t="p4t">Monthly season</b><p data-t="p4">Season pass, events and online leaderboards keep every month fresh.</p></li>
+</ul>
+
+<div class="bilder" id="bilder"></div>
+
+<div class="unten">
+  <a class="cta" id="play2" href="https://play.google.com/store/apps/details?id=com.cybluxstudios.evolyx">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z"/></svg>
+    <span data-t="knopf">Play free on Google Play</span>
+  </a>
+</div>
+
+<footer>
+  <div class="sprachen" id="sprachen"></div>
+  <div><b data-t="impressum">Imprint</b>: Cyblux Studios · Ibrahim Eroglu · Josef-Thoman-Straße 4, 6020 Innsbruck, Austria · genesisgame.support@gmail.com</div>
+  <div><a href="../" data-t="datenschutz">Privacy policy</a> · <a href="../nutzungsbedingungen.html" data-t="agb">Terms of use</a></div>
+  <div data-t="keinecookies">This page uses no cookies and no tracking.</div>
+  <div>Google Play is a trademark of Google LLC.</div>
+</footer>
+</main>
+
+<script>
+(function(){
+  var T={
+    en:{studio:"by Cyblux Studios",titel:"One planet.<br>100 evolutions.",unter:"Tap, upgrade and watch your world grow — from molten rock to living oceans, a Dyson swarm and finally a singularity.",knopf:"Play free on Google Play",hinweis:"Free to play · Android · 7 languages",p1t:"20 eras",p1:"Every era changes the whole planet — new look, new upgrades, new goals.",p2t:"Idle at your pace",p2:"Your planet keeps evolving while you are away. Come back to a bigger world.",p3t:"Collect worlds",p3:"Every world you reach stays in your collection — show any of them as your planet.",p4t:"Monthly season",p4:"Season pass, events and online leaderboards keep every month fresh.",impressum:"Imprint",datenschutz:"Privacy policy",agb:"Terms of use",keinecookies:"This page uses no cookies and no tracking."},
+    de:{studio:"von Cyblux Studios",titel:"Ein Planet.<br>100 Evolutionen.",unter:"Tippe, verbessere und sieh deiner Welt beim Wachsen zu — vom glühenden Gestein über lebende Ozeane bis zum Dyson-Schwarm und zur Singularität.",knopf:"Kostenlos bei Google Play",hinweis:"Kostenlos spielbar · Android · 7 Sprachen",p1t:"20 Ären",p1:"Jede Ära verändert den ganzen Planeten — neuer Look, neue Upgrades, neue Ziele.",p2t:"Idle in deinem Tempo",p2:"Dein Planet entwickelt sich weiter, während du weg bist. Komm zurück zu einer größeren Welt.",p3t:"Welten sammeln",p3:"Jede erreichte Welt bleibt in deiner Sammlung — zeig jede davon als deinen Planeten.",p4t:"Monatliche Season",p4:"Season-Pass, Events und Online-Ranglisten machen jeden Monat neu.",impressum:"Impressum",datenschutz:"Datenschutzerklärung",agb:"Nutzungsbedingungen",keinecookies:"Diese Seite verwendet keine Cookies und kein Tracking."},
+    es:{studio:"de Cyblux Studios",titel:"Un planeta.<br>100 evoluciones.",unter:"Toca, mejora y mira cómo crece tu mundo: de roca fundida a océanos llenos de vida, un enjambre de Dyson y, al final, una singularidad.",knopf:"Juega gratis en Google Play",hinweis:"Gratis · Android · 7 idiomas",p1t:"20 eras",p1:"Cada era transforma todo el planeta: nuevo aspecto, nuevas mejoras, nuevos objetivos.",p2t:"Idle a tu ritmo",p2:"Tu planeta sigue evolucionando mientras no estás. Vuelve a un mundo más grande.",p3t:"Colecciona mundos",p3:"Cada mundo que alcanzas se queda en tu colección; muestra el que quieras como tu planeta.",p4t:"Temporada mensual",p4:"Pase de temporada, eventos y clasificaciones online renuevan cada mes.",impressum:"Aviso legal",datenschutz:"Política de privacidad",agb:"Condiciones de uso",keinecookies:"Esta página no usa cookies ni seguimiento."},
+    pt:{studio:"da Cyblux Studios",titel:"Um planeta.<br>100 evoluções.",unter:"Toque, melhore e veja o seu mundo crescer: de rocha derretida a oceanos cheios de vida, um enxame de Dyson e, por fim, uma singularidade.",knopf:"Jogue grátis no Google Play",hinweis:"Grátis · Android · 7 idiomas",p1t:"20 eras",p1:"Cada era transforma o planeta inteiro: novo visual, novas melhorias, novos objetivos.",p2t:"Idle no seu ritmo",p2:"Seu planeta continua evoluindo enquanto você está fora. Volte para um mundo maior.",p3t:"Colecione mundos",p3:"Cada mundo que você alcança fica na sua coleção; mostre qualquer um como seu planeta.",p4t:"Temporada mensal",p4:"Passe de temporada, eventos e rankings online renovam todo mês.",impressum:"Informações legais",datenschutz:"Política de privacidade",agb:"Termos de uso",keinecookies:"Esta página não usa cookies nem rastreamento."},
+    fr:{studio:"par Cyblux Studios",titel:"Une planète.<br>100 évolutions.",unter:"Touche, améliore et regarde ton monde grandir : de la roche en fusion aux océans vivants, à un essaim de Dyson et enfin à une singularité.",knopf:"Joue gratuitement sur Google Play",hinweis:"Gratuit · Android · 7 langues",p1t:"20 ères",p1:"Chaque ère transforme toute la planète : nouveau look, nouvelles améliorations, nouveaux objectifs.",p2t:"Idle à ton rythme",p2:"Ta planète continue d’évoluer pendant ton absence. Reviens vers un monde plus grand.",p3t:"Collectionne des mondes",p3:"Chaque monde atteint reste dans ta collection : affiche celui que tu veux comme planète.",p4t:"Saison mensuelle",p4:"Passe de saison, événements et classements en ligne renouvellent chaque mois.",impressum:"Mentions légales",datenschutz:"Politique de confidentialité",agb:"Conditions d’utilisation",keinecookies:"Cette page n’utilise ni cookies ni suivi."},
+    tr:{studio:"Cyblux Studios",titel:"Tek bir gezegen.<br>100 evrim.",unter:"Dokun, geliştir ve dünyanın büyümesini izle: erimiş kayadan canlı okyanuslara, bir Dyson sürüsüne ve sonunda bir tekilliğe.",knopf:"Google Play'de ücretsiz oyna",hinweis:"Ücretsiz · Android · 7 dil",p1t:"20 çağ",p1:"Her çağ tüm gezegeni değiştirir: yeni görünüm, yeni geliştirmeler, yeni hedefler.",p2t:"Kendi hızında idle",p2:"Sen yokken de gezegenin gelişmeye devam eder. Daha büyük bir dünyaya geri dön.",p3t:"Dünyalar topla",p3:"Ulaştığın her dünya koleksiyonunda kalır; istediğini gezegenin olarak göster.",p4t:"Aylık sezon",p4:"Sezon kartı, etkinlikler ve çevrimiçi sıralamalar her ayı yeniler.",impressum:"Künye",datenschutz:"Gizlilik politikası",agb:"Kullanım koşulları",keinecookies:"Bu sayfa çerez veya takip kullanmaz."},
+    it:{studio:"di Cyblux Studios",titel:"Un pianeta.<br>100 evoluzioni.",unter:"Tocca, potenzia e guarda il tuo mondo crescere: dalla roccia fusa agli oceani pieni di vita, a uno sciame di Dyson e infine a una singolarità.",knopf:"Gioca gratis su Google Play",hinweis:"Gratis · Android · 7 lingue",p1t:"20 ere",p1:"Ogni era trasforma l’intero pianeta: nuovo aspetto, nuovi potenziamenti, nuovi obiettivi.",p2t:"Idle al tuo ritmo",p2:"Il tuo pianeta continua a evolversi mentre sei via. Torna a un mondo più grande.",p3t:"Colleziona mondi",p3:"Ogni mondo raggiunto resta nella tua collezione: mostra quello che vuoi come tuo pianeta.",p4t:"Stagione mensile",p4:"Pass stagionale, eventi e classifiche online rinnovano ogni mese.",impressum:"Note legali",datenschutz:"Informativa sulla privacy",agb:"Condizioni d’uso",keinecookies:"Questa pagina non usa cookie né tracciamento."}
+  };
+  var NAMEN={de:"Deutsch",en:"English",es:"Español",pt:"Português",fr:"Français",tr:"Türkçe",it:"Italiano"};
+  var BILDER=["01_world_green","03_era_reward","04_cores","05_ascension"];
+
+  // Herkunft fuer die Play-Console-Auswertung: ?src=facebook (Standard: landing)
+  var q=new URLSearchParams(location.search);
+  var quelle=(q.get("src")||q.get("utm_source")||"landing").replace(/[^a-z0-9_-]/gi,"").slice(0,30)||"landing";
+  var play="https://play.google.com/store/apps/details?id=com.cybluxstudios.evolyx&referrer="+
+           encodeURIComponent("utm_source="+quelle+"&utm_medium=landing");
+
+  function setze(sp){
+    var t=T[sp]||T.en;
+    document.documentElement.lang=sp;
+    document.querySelectorAll("[data-t]").forEach(function(e){var k=e.getAttribute("data-t");if(t[k])e.innerHTML=t[k];});
+    var b=document.getElementById("bilder");b.innerHTML="";
+    BILDER.forEach(function(n){var i=new Image();i.loading="lazy";i.alt="";i.src="img/"+sp+"_"+n+".jpg";b.appendChild(i);});
+    document.querySelectorAll("#sprachen button").forEach(function(x){x.setAttribute("aria-pressed",x.dataset.sp===sp);});
+    var hl=sp==="pt"?"pt-BR":sp;
+    ["play","play2"].forEach(function(id){document.getElementById(id).href=play+"&hl="+hl;});
+  }
+  var leiste=document.getElementById("sprachen");
+  Object.keys(NAMEN).forEach(function(sp){var x=document.createElement("button");x.type="button";x.dataset.sp=sp;x.textContent=NAMEN[sp];x.onclick=function(){setze(sp);};leiste.appendChild(x);});
+  var wunsch=(q.get("lang")||(navigator.languages&&navigator.languages[0])||navigator.language||"en").slice(0,2).toLowerCase();
+  setze(T[wunsch]?wunsch:"en");
+})();
+</script>
+</body>
+</html>
